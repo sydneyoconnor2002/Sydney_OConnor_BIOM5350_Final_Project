@@ -1,10 +1,12 @@
 # Sydney_OConnor_BIOM5350_Final_Project
 
-The goal of this project is to investigate whether PD-L1(CD274) and PD-L2(PDCD1LG2) gene expression differes between lung adenocarcinoma tumor tissue and normal lung tissue from the same patient. 
+The goal of this project is to investigate whether PD-L1 and PD-L2 gene expression differs between lung adenocarcinoma tumor tissue and normal lung tissue from the same patient. 
 
 Repository contents: 
 1. lung_cancer_analysis.ipyb: python notebook containing the data processing and analysis.
 2. README.md: project description, data sources, and instructions for running the code.
+3. Claude Code Chat History: contains the prompt and responses used to help with Python coding.
+4. Analytical Planning and Implementation: describes the steps of analysis and how AI was used. 
 
 Data Sources: 
 The data files are located in ~/P00_Final_Project_Data in CoCalc:
